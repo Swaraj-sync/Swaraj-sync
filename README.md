@@ -37,9 +37,8 @@
 
 ```yaml
 Name:       Swaraj Patil
-Role:       SDE Intern @ Swiggy, Bengaluru
-Education:  B.Tech CSE (Minor in AI & ML) — VIT-AP (CGPA: 8.34/10)
-Graduating: 2026
+Role:       SDE @ Swiggy, Bengaluru
+Education:  B.Tech CSE (Minor in AI & ML) — VIT 2026
 Focus:      Backend Engineering · Cloud Infrastructure · Agentic AI
 ```
 
